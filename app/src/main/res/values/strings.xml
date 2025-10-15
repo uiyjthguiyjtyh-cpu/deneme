@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sadece Biz</string>
+
+    <!-- Notifications -->
+    <string name="channel_daily_notes_name">Günlük Aşk Notları</string>
+    <string name="channel_daily_notes_description">Her gün saat 09:00'da aşk notu gönderir</string>
+    <string name="daily_note_title">Günün Aşk Notu</string>
+</resources>
