@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sadece Biz</string>
+    <string name="app_title">Sadece Biz</string>
+    <string name="welcome_message">Aşk Kutusuna Hoşgeldin</string>
+    <string name="qr_pair_button">QR Kod ile Eşleştir</string>
+    <string name="continue_button">Eşleştirilmişsen Devam Et</string>
+    <string name="qr_scan_prompt">QR Kodu Okutun</string>
+    <string name="pairing_successful">Eşleşme başarılı!</string>
+    <string name="invalid_qr_code">Geçersiz QR kodu!</string>
+    <string name="pair_first">Önce eşleşmelisiniz!</string>
+    <string name="biometric_title">Aşk Kutusu</string>
+    <string name="biometric_subtitle">Güvenli giriş için parmak izinizi kullanın</string>
+    <string name="biometric_cancel">İptal</string>
+    <string name="login_cancelled">Giriş iptal edildi</string>
+    <string name="authentication_failed">Kimlik doğrulama başarısız</string>
+</resources>
